@@ -1,0 +1,249 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@100..900&display=swap");
+
+:root {
+  --primary-red: #d00000;
+  --main-blue: #001f51;
+  --text-white: #ffffff;
+  --text-grey: #afafaf;
+  --secondary: #f3f3f3;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+  color: var(--main-blue);
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+a {
+  text-decoration: none;
+}
+h1,
+h2,
+h3,
+.h3-title,
+h4 {
+  font-family: "Inter", sans-serif;
+  color: var(--main-blue);
+  text-transform: capitalize;
+}
+h1 {
+  font-size: 100px;
+  line-height: 1;
+  font-weight: 400;
+}
+h2 {
+  font-size: 50px;
+  font-weight: 400;
+}
+.h3-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+h4 {
+  font-size: 23px;
+  font-weight: 600;
+}
+.heading-span {
+  color: var(--primary-red);
+  font-style: italic;
+  font-weight: bold;
+}
+/* NAVBAR CSS */
+.navbar-brand {
+  max-width: 210px;
+}
+.navlinks .nav-link {
+  color: var(--main-blue);
+  padding: 8px 15px;
+  font-weight: 500;
+  text-transform: capitalize;
+  transition: 0.5s ease;
+}
+#navMenu .nav-link:hover {
+  color: var(--primary-red);
+}
+
+/* Mobile Offcanvas */
+.offcanvas {
+  background: var(--main-blue);
+  color: white;
+}
+.offcanvas .nav-link {
+  color: var(--text-white);
+  margin: 8px 0;
+  font-size: 18px;
+}
+.offcanvas .nav-link:hover {
+  color: var(--primary-red);
+}
+.offcanvas-header .btn-close {
+  filter: brightness(0) invert(1);
+}
+.cmn-btn {
+  background: var(--main-blue);
+  color: var(--text-white);
+  padding: 14px 28px;
+  border-radius: 7px;
+  transition: 0.3s ease;
+  text-transform: capitalize;
+  display: inline-block;
+}
+.cmn-btn:hover {
+  background: var(--primary-red);
+}
+.formbtn {
+  width: 100%;
+  background: var(--primary-red);
+  color: white;
+  padding: 14px;
+  border-radius: 7px;
+  border: none;
+  transition: 0.3s;
+}
+.formbtn:hover {
+  background: var(--main-blue);
+}
+/* BANNER CSS*/
+.banner {
+  background: url("image/bannerbg.png") center/cover no-repeat;
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+}
+.bannercontent p {
+  max-width: 550px;
+}
+.bannerform {
+  background: #fff;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+}
+.form-control {
+  padding: 14px 20px;
+  border-radius: 7px;
+}
+textarea.form-control {
+  resize: none;
+}
+/* ABOUT CSS */
+.aboutcontent {
+  max-width: 540px;
+}
+/* PRODUCTS CSS */
+.products {
+  background: var(--secondary);
+}
+.loancard {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+}
+.loancard h4 {
+  margin-top: 15px;
+}
+/* FOOTER CSS */
+.footer {
+  background: url("image/footerbg.png") center/cover no-repeat;
+  position: relative;
+  padding: 50px 0;
+}
+.footer::after {
+  content: "";
+  background: var(--main-blue);
+  position: absolute;
+  inset: 0;
+  opacity: 0.9;
+  z-index: 1;
+}
+.footer-content,
+.footer_logo,
+.footer_logo img,
+.copyright,
+.copyright a {
+  position: relative;
+  z-index: 2;
+}
+.footer_logo {
+  max-width: 310px;
+  margin: 0 auto 20px;
+}
+/* COPYRIGHT CSS */
+.copyright {
+  color: var(--text-white);
+  text-transform: capitalize;
+  text-align: center;
+}
+.copyright a {
+  color: var(--text-white);
+}
+.copyright a:hover {
+  color: var(--primary-red);
+}
+/* MEDIA QUERY */
+@media (max-width: 1199px) {
+  h1 {
+    font-size: 80px;
+  }
+  h2 {
+    font-size: 44px;
+  }
+}
+@media (max-width: 991px) {
+     #navMenu .nav-link {
+    color: var(--main-blue);
+  }
+  .navbar-brand {
+    max-width: 180px;
+  }
+  .offcanvas .cmn-btn, .offcanvas .cmn-btn:hover{
+    background: var(--primary-red);
+    color:var(--secondary);
+  }
+  h4{
+    font-size: 17px;
+  }
+  .about img{
+    width:100%;
+  }
+  .aboutcontent{
+    max-width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  h1 {
+    font-size: 60px;
+  }
+  h2 {
+    font-size: 36px;
+  }
+}
+@media (max-width: 575px) {
+  h1 {
+    font-size: 42px;
+  }
+  h2 {
+    font-size: 30px;
+  }
+  .cmn-btn {
+    padding: 12px 18px;
+  }
+  .bannerform {
+    padding: 25px;
+  }
+}
+@media (max-width: 375px) {
+  h1 {
+    font-size: 35px;
+  }
+  h2 {
+    font-size: 26px;
+  }
+  .footer_logo {
+    max-width: 230px;
+  }
+}
